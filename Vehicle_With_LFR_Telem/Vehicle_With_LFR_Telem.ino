@@ -100,6 +100,7 @@ int s[6];
 int mid_value = 2000;
 int sensor, sum;
 int base[6] = { 1, 2, 4, 8, 16, 32 };
+char turn = 's';
 
 
 void setup() {
